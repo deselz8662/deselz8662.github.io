@@ -13,35 +13,35 @@ const projectArray = [
         title: "Visit Counter",
         summary: "A webpage that tracks user visits using JavaScript cookies and displays information about previous visits.",
         image: "https://placehold.co/600x400/23395d/ffffff?text=Visit+Counter",
-        repository: "https://github.com/YOUR-GITHUB-USERNAME/Visit-Counter"
+        repository: "https://github.com/deselz8662/Visit-Counter"
     },
 
     {
         title: "Form Validation",
         summary: "A signup form that uses jQuery and validator.js to check user information and display live error messages.",
         image: "https://placehold.co/600x400/2878c7/ffffff?text=Form+Validation",
-        repository: "https://github.com/YOUR-GITHUB-USERNAME/Form-Validation"
+        repository: "https://github.com/deselz8662/Form-Validation"
     },
 
     {
         title: "Road Trip Summary",
         summary: "A road trip calculator that calculates total miles traveled and fuel economy while saving information in browser storage.",
         image: "https://placehold.co/600x400/426b54/ffffff?text=Road+Trip+Summary",
-        repository: "https://github.com/YOUR-GITHUB-USERNAME/Road-Trip-Summary"
+        repository: "https://github.com/deselz8662/Road-Trip-Summary"
     },
 
     {
         title: "Bill Splitter",
         summary: "A JavaScript calculator that determines tips and divides restaurant bills evenly between multiple people.",
         image: "https://placehold.co/600x400/76558c/ffffff?text=Bill+Splitter",
-        repository: "https://github.com/YOUR-GITHUB-USERNAME/Bill-Splitter"
+        repository: "https://github.com/deselz8662/Bill-Splitter"
     },
 
     {
         title: "Shipping Calculator",
         summary: "A JavaScript project that uses user input and mathematical calculations to determine shipping information.",
         image: "https://placehold.co/600x400/9b653e/ffffff?text=Shipping+Calculator",
-        repository: "https://github.com/YOUR-GITHUB-USERNAME/Shipping-Calculator"
+        repository: "https://github.com/deselz8662/Shipping-Calculator"
     }
 
 ];
